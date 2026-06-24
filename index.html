@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Беляева Дарья — Промышленный дизайн</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-accent="blue">
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">Беляева <span>Дарья</span></a>
+    <ul class="nav__links">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="project1.html">Проект 1</a></li>
+      <li><a href="project2.html">Проект 2</a></li>
+      <li><a href="project3.html">Проект 3</a></li>
+      <li><a href="project4.html">Проект 4</a></li>
+    </ul>
+    <button class="nav__burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__content">
+      <span class="hero__label">Промышленный дизайн · 1-МГЗ-50 · 2025</span>
+      <h1 class="hero__title">Дизайн-подходы в промышленном дизайне</h1>
+      <p class="hero__sub">Четыре учебных проекта, исследующих различные стратегии проектирования: от массового производства до социального и концептуального дизайна.</p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3v10M3 8l5 5 5-5"/></svg>
+          Смотреть проекты
+        </a>
+        <a href="#theory" class="btn btn--outline">Теория подходов</a>
+      </div>
+      <div class="hero__meta">
+        <div class="hero__meta-item">
+          <span class="label">Студент</span>
+          <span class="value">Беляева Дарья</span>
+        </div>
+        <div class="hero__meta-item">
+          <span class="label">Группа</span>
+          <span class="value">1-МГЗ-50</span>
+        </div>
+        <div class="hero__meta-item">
+          <span class="label">Дисциплина</span>
+          <span class="value">Пром. дизайн</span>
+        </div>
+        <div class="hero__meta-item">
+          <span class="label">Проектов</span>
+          <span class="value">4</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__visual img-ph">
+      <img src="images/hero-cover.jpg" alt="Промышленный дизайн" onerror="this.style.display='none'">
+      <div class="hero__badge">Мусорное ведро</div>
+    </div>
+  </section>
+
+  <!-- THEORY -->
+  <section class="section" id="theory">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Теория</span>
+        <h2>Дизайн-подходы</h2>
+        <p class="body-lg" style="max-width:560px">Пять стратегий, определяющих логику проектирования промышленного объекта — от функции до смысла.</p>
+      </div>
+      <div class="approaches-grid">
+
+        <div class="approach-card reveal">
+          <div class="approach-card__num">01</div>
+          <h3 class="approach-card__title">Массовое производство потребительских товаров</h3>
+          <p class="approach-card__desc">Стандартизация форм и технологий для достижения максимальной тиражируемости. Функция и себестоимость определяют решение. Литьё под давлением, минимальный материал.</p>
+          <div class="approach-card__example">Пример: <strong>JETB 11</strong> — Пластиковое мусорное ведро, серийное производство, 2000-е</div>
+        </div>
+
+        <div class="approach-card reveal reveal-delay-1">
+          <div class="approach-card__num">02</div>
+          <h3 class="approach-card__title">Ответ на социальные нужды и вызовы времени</h3>
+          <p class="approach-card__desc">Дизайн как инструмент решения общественных проблем. Продукт отвечает на изменения в поведении людей, экологические вызовы или потребности уязвимых групп.</p>
+          <div class="approach-card__example">Пример: <strong>Bo Pedaalemmer</strong> — Brabantia, раздельный сбор мусора, 2010-е</div>
+        </div>
+
+        <div class="approach-card reveal reveal-delay-2">
+          <div class="approach-card__num">03</div>
+          <h3 class="approach-card__title">Форма ради формы и самовыражение</h3>
+          <p class="approach-card__desc">Эстетическое высказывание превыше утилитарности. Дизайнер работает как художник — объект несёт визуальный образ и становится арт-объектом.</p>
+          <div class="approach-card__example">Пример: <strong>Egg Waste Bin</strong> — SoldiDesign, яйцевидная форма, глянцевый ABS-пластик</div>
+        </div>
+
+        <div class="approach-card reveal reveal-delay-3">
+          <div class="approach-card__num">04</div>
+          <h3 class="approach-card__title">Концепция прежде всего</h3>
+          <p class="approach-card__desc">Идея или нарратив первичны. Объект является носителем концепции, может быть не рассчитан на массовое производство, но точно передаёт авторский замысел.</p>
+          <div class="approach-card__example">Пример: <strong>Без названия</strong> — RomaUvarovDesign × ODOR, «бабушкино ведро» в коллаборации с брендом, 2025</div>
+        </div>
+
+        <div class="approach-card reveal reveal-delay-4">
+          <div class="approach-card__num">05</div>
+          <h3 class="approach-card__title">Технологический прорыв</h3>
+          <p class="approach-card__desc">Новые технологии формируют новый класс объектов. Инновация в механике, материалах или интерфейсе открывает ранее недостижимые пользовательские сценарии.</p>
+          <div class="approach-card__example">Пример: <strong>Simplehuman Sensor Can</strong> — сенсорное открытие крышки, датчик движения, 2010-е</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects" style="background:var(--surface)">
+    <div class="container">
+      <div class="section-head section-head--row reveal">
+        <div>
+          <span class="eyebrow">Учебные проекты</span>
+          <h2>Четыре работы</h2>
+        </div>
+        <p class="body-md" style="max-width:300px;text-align:right">Каждый проект — отдельный дизайн-подход, исследованный на практике</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <a href="project1.html" class="project-card reveal" data-accent="blue">
+          <div class="project-card__img img-ph" style="--img-color:#DBEAFE">
+            <img src="images/project1/cover.jpg" alt="Flowa" onerror="this.style.display='none'">
+            <span class="project-card__tag">Социальный дизайн</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__num">Проект №1</span>
+            <h3 class="project-card__title">Flowa</h3>
+            <p class="project-card__approach">Ответ на социальные нужды и вызовы времени</p>
+            <p class="project-card__desc">Настольная лампа для детей 4–7 лет, помогающая справляться с дефицитом внимания. Гибкая ножка, движущиеся формы внутри полупрозрачной колбы.</p>
+            <div class="project-card__footer">
+              <span class="btn btn--primary" style="--accent:#1A56FF">Открыть проект →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Project 2 -->
+        <a href="project2.html" class="project-card reveal reveal-delay-1" data-accent="green">
+          <div class="project-card__img img-ph" style="--img-color:#DCFCE7">
+            <img src="images/project2/cover.jpg" alt="Проект 2" onerror="this.style.display='none'">
+            <span class="project-card__tag">Массовое производство</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__num">Проект №2</span>
+            <h3 class="project-card__title">Название проекта 2</h3>
+            <p class="project-card__approach">Массовое производство потребительских товаров</p>
+            <p class="project-card__desc">Описание второго проекта будет добавлено после готовности презентации. Здесь будет краткое резюме концепции и ключевые особенности.</p>
+            <div class="project-card__footer">
+              <span class="btn btn--primary" style="--accent:#16A34A">Открыть проект →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Project 3 -->
+        <a href="project3.html" class="project-card reveal reveal-delay-2" data-accent="orange">
+          <div class="project-card__img img-ph" style="--img-color:#FFEDD5">
+            <img src="images/project3/cover.jpg" alt="Проект 3" onerror="this.style.display='none'">
+            <span class="project-card__tag">Форма и самовыражение</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__num">Проект №3</span>
+            <h3 class="project-card__title">Название проекта 3</h3>
+            <p class="project-card__approach">Форма ради формы, самовыражение</p>
+            <p class="project-card__desc">Описание третьего проекта будет добавлено после готовности презентации. Здесь будет краткое резюме концепции.</p>
+            <div class="project-card__footer">
+              <span class="btn btn--primary" style="--accent:#EA580C">Открыть проект →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Project 4 -->
+        <a href="project4.html" class="project-card reveal reveal-delay-3" data-accent="purple">
+          <div class="project-card__img img-ph" style="--img-color:#EDE9FE">
+            <img src="images/project4/cover.jpg" alt="Проект 4" onerror="this.style.display='none'">
+            <span class="project-card__tag">Концепция</span>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__num">Проект №4</span>
+            <h3 class="project-card__title">Название проекта 4</h3>
+            <p class="project-card__approach">Концепция прежде всего</p>
+            <p class="project-card__desc">Описание четвёртого проекта будет добавлено после готовности презентации. Здесь будет краткое резюме концепции.</p>
+            <div class="project-card__footer">
+              <span class="btn btn--primary" style="--accent:#7C3AED">Открыть проект →</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <div class="footer__logo">Беляева <span>Дарья</span></div>
+      <p class="footer__desc">Учебное портфолио по дисциплине «Промышленный дизайн». Кафедра цифровых и аддитивных технологий.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Проекты</h4>
+      <ul>
+        <li><a href="project1.html">Flowa — Настольная лампа</a></li>
+        <li><a href="project2.html">Проект №2</a></li>
+        <li><a href="project3.html">Проект №3</a></li>
+        <li><a href="project4.html">Проект №4</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Контакт</h4>
+      <ul>
+        <li><a href="#">Беляева Дарья</a></li>
+        <li><a href="#">Группа 1-МГЗ-50</a></li>
+        <li><a href="#">Промышленный дизайн</a></li>
+        <li><a href="#">2025</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>© 2025 Беляева Дарья · Промышленный дизайн · 1-МГЗ-50</p>
+    <p>Кафедра цифровых и аддитивных технологий</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

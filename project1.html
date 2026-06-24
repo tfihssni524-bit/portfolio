@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowa — Настольная лампа · Беляева Дарья</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    :root { --accent: #1A56FF; }
+    .project-hero { background: #0A1628; }
+    .project-hero__bg { opacity: .35; }
+    .audience-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; }
+    .moodboard-label {
+      position: absolute;
+      bottom: 12px; left: 12px;
+      background: rgba(17,17,16,.7);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+    .moodboard__item { aspect-ratio: 1; }
+    .moodboard__item:first-child { aspect-ratio: auto; }
+    .tech-spec {
+      background: var(--ink);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .tech-spec__item { display: flex; flex-direction: column; gap: 4px; }
+    .tech-spec__item .key { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; opacity: .4; }
+    .tech-spec__item .val { font-family: var(--font-display); font-weight: 700; font-size: 18px; }
+    @media(max-width:600px){ .tech-spec{ grid-template-columns:1fr; } .audience-stats{ grid-template-columns:1fr 1fr; } }
+  </style>
+</head>
+<body data-accent="blue">
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">Беляева <span>Дарья</span></a>
+    <ul class="nav__links">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="project1.html" class="active">Проект 1</a></li>
+      <li><a href="project2.html">Проект 2</a></li>
+      <li><a href="project3.html">Проект 3</a></li>
+      <li><a href="project4.html">Проект 4</a></li>
+    </ul>
+    <button class="nav__burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-wrap">
+
+  <!-- PROJECT HERO -->
+  <header class="project-hero">
+    <div class="project-hero__bg img-ph">
+      <img src="images/project1/hero.jpg" alt="Flowa" onerror="this.style.display='none'">
+    </div>
+    <div class="project-hero__overlay"></div>
+    <div class="project-hero__num">01</div>
+    <div class="project-hero__content">
+      <div class="project-hero__meta">
+        <span class="project-hero__eyebrow">Проект №1 · Настольная лампа</span>
+        <h1 class="project-hero__title">Flowa</h1>
+        <p class="project-hero__sub">Настольная лампа для детей, помогающая справляться с дефицитом внимания через плавный, живой световой поток.</p>
+        <div class="project-hero__pills">
+          <span class="project-hero__pill project-hero__pill--accent">Ответ на социальные нужды</span>
+          <span class="project-hero__pill">Промышленный дизайн</span>
+          <span class="project-hero__pill">2025</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- 01 ЦЕЛЕВАЯ АУДИТОРИЯ -->
+    <section class="project-section reveal">
+      <div class="section-label">
+        <span class="section-label__num">01</span>
+        <div class="section-label__line"></div>
+        <span class="section-label__name">Целевая аудитория</span>
+      </div>
+
+      <div class="two-col two-col--2-3">
+        <div>
+          <h2 class="h2" style="margin-bottom:20px">Дети 4–7 лет</h2>
+          <p class="body-lg">Мальчики и девочки, которые сталкиваются с первой учебной нагрузкой — чтением развивающих книг и выполнением простых домашних заданий.</p>
+          <p class="body-md" style="margin-top:16px">Им трудно сосредоточиться, внимание быстро рассеивается, и занятия превращаются в стресс для ребёнка и родителей.</p>
+          <div class="audience-stats">
+            <div class="stat-block">
+              <span class="stat-block__value">4–7</span>
+              <span class="stat-block__label">Возраст, лет</span>
+            </div>
+            <div class="stat-block">
+              <span class="stat-block__value">♂♀</span>
+              <span class="stat-block__label">Пол</span>
+            </div>
+            <div class="stat-block">
+              <span class="stat-block__value">30'</span>
+              <span class="stat-block__label">Фокус внимания</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="persona-card">
+          <div class="persona-card__header">
+            <div class="persona-card__avatar img-ph">
+              <img src="images/project1/persona.jpg" alt="Персона" onerror="this.style.display='none'">
+            </div>
+            <div class="persona-card__info">
+              <h4>Маша, 6 лет</h4>
+              <p>Первый класс. Активная, любопытная</p>
+            </div>
+          </div>
+          <ul class="persona-card__list">
+            <li>Не может долго сидеть за уроками без отвлечений</li>
+            <li>Рисует и лепит с удовольствием, но книги кажутся скучными</li>
+            <li>Родители хотят спокойно делать домашнее задание</li>
+            <li>Любит наблюдать за движущимися вещами</li>
+            <li>Боится темноты, нужен мягкий ночной свет</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 ПРОБЛЕМА -->
+    <section class="project-section reveal">
+      <div class="section-label">
+        <span class="section-label__num">02</span>
+        <div class="section-label__line"></div>
+        <span class="section-label__name">Проблема / Боль</span>
+      </div>
+
+      <div class="pain-block">
+        <h3>Дефицит внимания мешает учиться</h3>
+        <p>У детей 4–7 лет концентрация внимания естественно невысока — это физиологическая норма. Но привычные способы обучения не адаптированы под этот факт, и занятия превращаются в борьбу.</p>
+        <div class="pain-items">
+          <div class="pain-item">
+            <div class="pain-item__icon">😔</div>
+            <div class="pain-item__text">
+              <h5>Быстрая утомляемость</h5>
+              <p>Ребёнок теряет концентрацию уже через 5–10 минут. Стандартные лампы не создают успокаивающей среды.</p>
+            </div>
+          </div>
+          <div class="pain-item">
+            <div class="pain-item__icon">😰</div>
+            <div class="pain-item__text">
+              <h5>Перегрузка и стресс</h5>
+              <p>Давление «делай задание» без инструментов саморегуляции создаёт тревожность и негативный опыт обучения.</p>
+            </div>
+          </div>
+          <div class="pain-item">
+            <div class="pain-item__icon">💡</div>
+            <div class="pain-item__text">
+              <h5>Нет спокойного инструмента</h5>
+              <p>На рынке нет детских ламп, которые помогают не через игру или звук, а через мягкое визуальное наблюдение.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 ЭСТЕТИКА И ИДЕЯ -->
+    <section class="project-section reveal">
+      <div class="section-label">
+        <span class="section-label__num">03</span>
+        <div class="section-label__line"></div>
+        <span class="section-label__name">Эстетика и идея</span>
+      </div>
+
+      <div class="two-col" style="margin-bottom:40px">
+        <div>
+          <h2 class="h2" style="margin-bottom:16px">Движение как успокоение</h2>
+          <p class="body-lg">Идея Flowa пришла из наблюдения за лавовыми лампами и их гипнотическим эффектом. Плавное, непредсказуемое движение форм создаёт фокус без усилий.</p>
+          <p class="body-md" style="margin-top:12px">Визуальное направление: мягкие органические формы, пастельная палитра, скандинавская минималистичность детского дизайна.</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <p class="body-md"><strong>Ключевые референсы:</strong></p>
+          <p class="body-md">Лавовые лампы (Mathmos), детские ночники Liewood, сенсорные игрушки Montessori, системы биофидбэка для детей.</p>
+          <p class="body-md" style="margin-top:8px"><strong>Ключевые слова:</strong> flow, calm, organic, glow, soft, focus.</p>
+        </div>
+      </div>
+
+      <!-- Аналоги -->
+      <h3 class="h3" style="margin-bottom:24px">Аналоги</h3>
+      <div class="analogs-grid">
+        <div class="analog-card">
+          <div class="analog-card__img img-ph">
+            <img src="images/project1/analog1.jpg" alt="Sylva Table Lamp" onerror="this.style.display='none'">
+          </div>
+          <div class="analog-card__body">
+            <p class="analog-card__brand">Gingko Design</p>
+            <h4 class="analog-card__name">Sylva Table Lamp</h4>
+            <p class="analog-card__desc">Настольная лампа с чистым минималистичным силуэтом и мягким светом, создающая атмосферу уюта и спокойствия.</p>
+          </div>
+        </div>
+        <div class="analog-card">
+          <div class="analog-card__img img-ph">
+            <img src="images/project1/analog2.jpg" alt="Winston Night Light" onerror="this.style.display='none'">
+          </div>
+          <div class="analog-card__body">
+            <p class="analog-card__brand">Studio Wohnglück</p>
+            <h4 class="analog-card__name">Winston Night Light Panda</h4>
+            <p class="analog-card__desc">Ночник-панда из мягкого пластика с тёплым светом. Дизайн — милый и спокойный, не яркий, идеально для детской комнаты.</p>
+          </div>
+        </div>
+        <div class="analog-card">
+          <div class="analog-card__img img-ph">
+            <img src="images/project1/analog3.jpg" alt="Lampe Lava Magma" onerror="this.style.display='none'">
+          </div>
+          <div class="analog-card__body">
+            <p class="analog-card__brand">Herux Paris</p>
+            <h4 class="analog-card__name">Lampe Lava Magma Argenté</h4>
+            <p class="analog-card__desc">Лавовая лампа с плавным движением жидкости внутри, создающая тёплую и расслабляющую атмосферу.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 КОНЦЕПЦИЯ -->
+    <section class="project-section reveal">
+      <div class="section-label">
+        <span class="section-label__num">04</span>
+        <div class="section-label__line"></div>
+        <span class="section-label__name">Концепция</span>
+      </div>
+
+      <div class="two-col two-col--3-2" style="margin-bottom:48px">
+        <div>
+          <h2 class="h2" style="margin-bottom:20px">Flowa — лампа, которая плывёт</h2>
+          <p class="body-lg">Лампа на гибкой ножке с направленным светом и полупрозрачной средой внутри, где медленно движущиеся органические формы плавно меняют световой поток.</p>
+          <p class="body-md" style="margin-top:16px">Свет не фиксирован, а «плывёт» — создавая спокойные, живые паттерны для наблюдения. Цель — развивать устойчивое внимание и снижать перегрузку через наблюдение без заданий и усилий.</p>
+        </div>
+        <div class="img-ph" style="border-radius:var(--radius-lg);aspect-ratio:3/4;">
+          <img src="images/project1/render-main.jpg" alt="Flowa render" onerror="this.style.display='none'">
+        </div>
+      </div>
+
+      <div class="concept-features">
+        <div class="concept-feature">
+          <span class="concept-feature__icon">🌊</span>
+          <h4 class="concept-feature__title">Живой свет</h4>
+          <p class="concept-feature__desc">Медленно движущиеся формы внутри колбы создают паттерны, меняющие световой поток каждую секунду.</p>
+        </div>
+        <div class="concept-feature">
+          <span class="concept-feature__icon">🦆</span>
+          <h4 class="concept-feature__title">Гибкая ножка</h4>
+          <p class="concept-feature__desc">Силиконовая гибкая шея позволяет направлять свет в любую сторону и менять угол обзора.</p>
+        </div>
+        <div class="concept-feature">
+          <span class="concept-feature__icon">🎨</span>
+          <h4 class="concept-feature__title">Пастельная палитра</h4>
+          <p class="concept-feature__desc">Голубой корпус и тёплые оранжевые вставки — успокаивающая комбинация для детской среды.</p>
+        </div>
+        <div class="concept-feature">
+          <span class="concept-feature__icon">🔘</span>
+          <h4 class="concept-feature__title">Простое управление</h4>
+          <p class="concept-feature__desc">Одна кнопка на основании: ребёнок включает и выключает лампу самостоятельно.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 ЭСКИЗЫ -->
+    <section class="project-section reveal">
+      <div class="section-label">
+        <span class="section-label__num">05</span>
+        <div class="section-label__line"></div>
+        <span class="section-label__name">Эскизы</span>
+      </div>
+
+      <p class="body-md" style="margin-bottom:32px;max-width:560px">Промежуточные наработки по визуальной и смысловой составляющим. Поиск формы ножки, конфигурации колбы и расположения кнопки управления.</p>
+
+      <div class="sketches-gallery">
+        <div class="sketch-item">
+          <div class="sketch-item__img img-ph">
+            <img src="images/project1/sketch1.jpg" alt="Эскиз главный" onerror="this.style.display='none'">
+          </div>
+          <div class="sketch-item__caption">Итоговый вариант — гибкая ножка и шарообразная колба</div>
+        </div>
+        <div class="sketch-item">
+          <div class="sketch-item__img img-ph">
+            <img src="images/project1/sketch2.jpg" alt="Эскиз 2" onerror="this.style.display='none'">
+          </div>
+          <div class="sketch-item__caption">Плоская база с двойной колбой</div>
+        </div>
+        <div class="sketch-item">
+          <div class="sketch-item__img img-ph">
+            <img src="images/project1/sketch3.jpg" alt="Эскиз 3" onerror="this.style.display='none'">
+          </div>
+          <div class="sketch-item__caption">Вариант с прямой ножкой</div>
+        </div>
+        <div class="sketch-item">
+          <div class="sketch-item__img img-ph">
+            <img src="images/project1/sketch4.jpg" alt="Эскиз 4" onerror="this.style.display='none'">
+          </div>
+          <div class="sketch-item__caption">Форма растения-корня</div>
+        </div>
+        <div class="sketch-item">
+          <div class="sketch-item__img img-ph">
+            <img src="images/project1/sketch5.jpg" alt="Эскиз 5" onerror="this.style.display='none'">
+          </div>
+          <div class="sketch-item__caption">Поперечный разрез колбы</div>
+        </div>
+        <div class="sketch-item">
+          <div class="sketch-item__img img-ph">
+            <img src="images/project1/sketch6.jpg" alt="Эскиз 6" onerror="this.style.display='none'">
+          </div>
+          <div class="sketch-item__caption">Вид сверху — разметка основания</div>
+        </div>
+        <div class="sketch-item">
+          <div class="sketch-item__img img-ph">
+            <img src="images/project1/sketch7.jpg" alt="Эскиз 7" onerror="this.style.display='none'">
+          </div>
+          <div class="sketch-item__caption">Кнопка включения на основании</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 ПРОТОТИП -->
+    <section class="project-section reveal">
+      <div class="section-label">
+        <span class="section-label__num">06</span>
+        <div class="section-label__line"></div>
+        <span class="section-label__name">Прототип</span>
+      </div>
+
+      <!-- Чертёж -->
+      <h3 class="h3" style="margin-bottom:24px">Чертёж и проекции</h3>
+      <div class="two-col" style="margin-bottom:48px">
+        <div>
+          <div class="img-ph" style="border-radius:var(--radius-lg);aspect-ratio:4/3;">
+            <img src="images/project1/drawing1.jpg" alt="Чертёж фронт" onerror="this.style.display='none'">
+          </div>
+          <p class="body-sm" style="margin-top:8px;text-align:center">Фронтальная проекция · Высота 280 мм · База 120 мм</p>
+        </div>
+        <div>
+          <div class="img-ph" style="border-radius:var(--radius-lg);aspect-ratio:4/3;">
+            <img src="images/project1/drawing2.jpg" alt="Чертёж сбоку" onerror="this.style.display='none'">
+          </div>
+          <p class="body-sm" style="margin-top:8px;text-align:center">Вид сбоку · Высота 315 мм · База 120 мм</p>
+        </div>
+      </div>
+
+      <!-- Компоненты -->
+      <h3 class="h3" style="margin-bottom:24px">Основные компоненты</h3>
+      <div class="two-col" style="margin-bottom:48px">
+        <div class="components-list">
+          <div class="component-row">
+            <span class="component-row__num">01</span>
+            <span class="component-row__name">Шарообразная колба</span>
+            <span class="component-row__desc">∅ 60 мм, полупрозрачный ABS</span>
+          </div>
+          <div class="component-row">
+            <span class="component-row__num">02</span>
+            <span class="component-row__name">Гибкая силиконовая ножка</span>
+            <span class="component-row__desc">∅ 5 мм, гибкость 360°</span>
+          </div>
+          <div class="component-row">
+            <span class="component-row__num">03</span>
+            <span class="component-row__name">Круглое основание</span>
+            <span class="component-row__desc">∅ 120 мм, высота 25 мм</span>
+          </div>
+          <div class="component-row">
+            <span class="component-row__num">04</span>
+            <span class="component-row__name">Кнопка включения</span>
+            <span class="component-row__desc">∅ 10 мм, силикон</span>
+          </div>
+          <div class="component-row">
+            <span class="component-row__num">05</span>
+            <span class="component-row__name">Органические вставки</span>
+            <span class="component-row__desc">силикон, цвет coral</span>
+          </div>
+          <div class="component-row">
+            <span class="component-row__num">06</span>
+            <span class="component-row__name">LED-источник</span>
+            <span class="component-row__desc">тёплый белый, 3000K</span>
+          </div>
+        </div>
+        <div class="tech-spec">
+          <div class="tech-spec__item">
+            <span class="key">Высота</span>
+            <span class="val">280–315 мм</span>
+          </div>
+          <div class="tech-spec__item">
+            <span class="key">Диаметр базы</span>
+            <span class="val">120 мм</span>
+          </div>
+          <div class="tech-spec__item">
+            <span class="key">Диаметр колбы</span>
+            <span class="val">60 мм</span>
+          </div>
+          <div class="tech-spec__item">
+            <span class="key">Материал корпуса</span>
+            <span class="val">ABS + силикон</span>
+          </div>
+          <div class="tech-spec__item">
+            <span class="key">Цвет</span>
+            <span class="val">Голубой / Coral</span>
+          </div>
+          <div class="tech-spec__item">
+            <span class="key">Аудитория</span>
+            <span class="val">4–7 лет</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Финальные рендеры -->
+      <h3 class="h3" style="margin-bottom:24px">Финальная визуализация</h3>
+      <div class="renders-grid">
+        <div class="render-item render-main img-ph">
+          <img src="images/project1/render1.jpg" alt="Рендер 1" onerror="this.style.display='none'">
+        </div>
+        <div class="render-item render-sub img-ph">
+          <img src="images/project1/render2.jpg" alt="Рендер 2" onerror="this.style.display='none'">
+        </div>
+        <div class="render-item render-sub img-ph">
+          <img src="images/project1/render3.jpg" alt="Рендер 3" onerror="this.style.display='none'">
+        </div>
+        <div class="render-item render-sub img-ph">
+          <img src="images/project1/render4.jpg" alt="Рендер 4" onerror="this.style.display='none'">
+        </div>
+        <div class="render-item render-sub img-ph">
+          <img src="images/project1/render5.jpg" alt="Рендер 5" onerror="this.style.display='none'">
+        </div>
+        <div class="render-item render-sub img-ph">
+          <img src="images/project1/render6.jpg" alt="Рендер 6" onerror="this.style.display='none'">
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PROJECT NAV -->
+    <nav class="project-nav">
+      <a href="index.html" class="project-nav__item">
+        <span class="label">← Назад</span>
+        <span class="title">Главная</span>
+      </a>
+      <a href="project2.html" class="project-nav__item project-nav__item--next">
+        <span class="label">Следующий →</span>
+        <span class="title">Проект №2</span>
+      </a>
+    </nav>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <div class="footer__logo">Беляева <span>Дарья</span></div>
+      <p class="footer__desc">Учебное портфолио по дисциплине «Промышленный дизайн». Кафедра цифровых и аддитивных технологий.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Проекты</h4>
+      <ul>
+        <li><a href="project1.html">Flowa — Настольная лампа</a></li>
+        <li><a href="project2.html">Проект №2</a></li>
+        <li><a href="project3.html">Проект №3</a></li>
+        <li><a href="project4.html">Проект №4</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Контакт</h4>
+      <ul>
+        <li><a href="#">Беляева Дарья</a></li>
+        <li><a href="#">Группа 1-МГЗ-50</a></li>
+        <li><a href="#">Промышленный дизайн</a></li>
+        <li><a href="#">2025</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>© 2025 Беляева Дарья · Промышленный дизайн · 1-МГЗ-50</p>
+    <p>Кафедра цифровых и аддитивных технологий</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
